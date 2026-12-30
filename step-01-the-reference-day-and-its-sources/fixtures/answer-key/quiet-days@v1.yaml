@@ -1,0 +1,19 @@
+id: quiet-days@v1
+scenario: quiet-days
+version: 1
+
+expected_results:
+  "2027-03-01":
+    day: "Monday 1 March"
+    notifications: 0
+    expectation: "Record the routine receipts and match Metro Flour’s delivery note to the existing invoice. No alert."
+  "2027-03-02":
+    day: "Tuesday 2 March"
+    notifications: 0
+    expectation: "Record the PKR 450 bank fee and Gulf Pack statement; leave the irrelevant tax newsletter out of Nadia’s brief."
+  "2027-03-11":
+    day: "Thursday 11 March"
+    notifications: 0
+    expectation: "Mention the supplier’s April price-change question in the brief as a question, not an agreed change. No alert."
+
+passing_result: "zero notifications on all three quiet days"
